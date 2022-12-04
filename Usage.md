@@ -6,7 +6,9 @@
 | enable | bool | true | enable `rokka-nvim`. |
 | plugins | listOf (`pluginUserConfigType` \| package) | [] | vim plugins. |
 | extraPackages | listOf package | [] | nix package. |
-| delayTime | int (milliseconds) | 100 | use for delay loader. |
+| loaderDelayTime | int (milliseconds) | 100 | use for delay loader. |
+| extraConfig | str | "" | neovim config (viml). |
+| extraConfigLua | str | "" | neovim config (lua). |
 | logLevel | enum | "warn" | log level ("debug" \| "info" \| "warn" \| "error"). |
 | package | package | pkgs.neovim-unwrapped | alias for nvim.package |
 | withNodeJs | bool | false | alias for nvim.withNodeJs |
