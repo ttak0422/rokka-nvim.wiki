@@ -9,6 +9,7 @@
 | loaderDelayTime | int (milliseconds) | 100 | use for delay loader. |
 | extraConfig | str | "" | neovim config (viml). |
 | extraConfigLua | str | "" | neovim config (lua). |
+| compileInitFile | bool | false | compile init file (lua). |
 | logLevel | enum | "warn" | log level ("debug" \| "info" \| "warn" \| "error"). |
 | package | package | pkgs.neovim-unwrapped | alias for nvim.package |
 | withNodeJs | bool | false | alias for nvim.withNodeJs |
