@@ -4,6 +4,7 @@
 | name | type | default | description |
 |:-:|:-:|:-:|:-:|
 | enable | bool | true | enable `rokka-nvim`. |
+| excludePaths | listOf str | [[...]](https://github.com/ttak0422/rokka-nvim/blob/03ffeed2afb0545197eaee0d33424b94d332c638/modules/hm-nvim-wrapper.nix#L96-L107) | ignore plugins path (relative to the root). |
 | plugins | listOf (`pluginUserConfigType` \| package) | [] | vim plugins. |
 | extraPackages | listOf package | [] | nix package. |
 | loaderDelayTime | int (milliseconds) | 100 | use for delay loader. |
